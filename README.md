@@ -98,10 +98,10 @@ Power Supply
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/SrushtiSriDatta/Smart-Engery-Meter.git
+   git clone https://github.com/SrushtiSriDatta/Smart-Energy-Meter.git
    ```
 
-2. Open `Smart Enegry meter.ino` in Arduino IDE
+2. Open `Smart-Energy-Meter.ino` in Arduino IDE
 
 3. Update the configuration in the file:
    ```cpp
